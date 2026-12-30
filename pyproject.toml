@@ -1,0 +1,27 @@
+[project]
+name = "argentina-sube-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "felde", email = "felamas@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.5.1",
+    "duckdb>=2.0.1",
+    "pyarrow>=27.0.0",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+argentina-sube-pipeline = "argentina_sube_pipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+]

@@ -1,0 +1,8 @@
+.venv/
+data/
+*.csv
+*.parquet
+*.tfstate*
+.terraform/
+*.tfvars
+*.json
